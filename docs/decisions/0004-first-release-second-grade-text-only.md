@@ -1,6 +1,6 @@
 # 0004. First release: second grade, text only, heroes addressed by title
 
-- **Status:** Proposed
+- **Status:** Accepted
 - **Date:** 2026-12-16
 - **Decided by:** David Welte
 

@@ -1,6 +1,6 @@
 # 0005. Screen format: a 16 by 12 grid in 4:3, tablet and laptop first
 
-- **Status:** Proposed
+- **Status:** Accepted
 - **Date:** 2026-12-16
 - **Decided by:** David Welte
 

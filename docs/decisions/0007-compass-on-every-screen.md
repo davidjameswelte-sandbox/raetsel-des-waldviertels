@@ -1,6 +1,6 @@
 # 0007. Show the compass on every screen, inside as well as outside
 
-- **Status:** Proposed
+- **Status:** Accepted
 - **Date:** 2026-12-16
 - **Decided by:** David Welte
 - **Supersedes:** one point of decision 0006 (inside screens have no compass)

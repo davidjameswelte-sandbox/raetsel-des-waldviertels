@@ -46,8 +46,13 @@ those images, which is as fast as using picture files.
 - **Palettes in the data:** each region's colours, such as the darker grass of the forest, come
   from the region's data file. The drawing code never checks the story, the place or the game's
   state; it only draws what it is told, in the colours it is given.
+- **Heroes in three views:** each of the four heroes is drawn from the front, the back and the
+  side, with the side view flipped for left and right. Walking is shown with the prototype's
+  gentle bob up and down rather than full walking frames, which keeps the drawing work small and
+  suits the picture-book look.
 - The prototype's drawing functions can be used as a starting point, rewritten to follow these
-  rules.
+  rules. The prototype's title portrait is not carried over: it was made for the owner's family
+  only.
 
 ## Reasons
 
@@ -67,3 +72,6 @@ those images, which is as fast as using picture files.
   decision.
 - The cached images must be drawn at the device's screen sharpness, so they stay crisp on sharp
   displays.
+- A short **art style guide** in docs records the look that so far lives only in the prototype's
+  code: the palette, outline thickness, proportions for characters and how the light falls. New
+  art follows it, so it keeps belonging together, and the art gallery is where it is checked.

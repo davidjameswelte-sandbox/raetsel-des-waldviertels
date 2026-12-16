@@ -1,6 +1,6 @@
 # 0006. Screen engine: screens as data, four layers, regions and tap to walk
 
-- **Status:** Proposed
+- **Status:** Accepted
 - **Date:** 2026-12-16
 - **Decided by:** David Welte
 

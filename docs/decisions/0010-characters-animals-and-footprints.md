@@ -1,6 +1,6 @@
 # 0010. Characters, animals and footprints on the grid
 
-- **Status:** Proposed
+- **Status:** Accepted
 - **Date:** 2026-12-17
 - **Decided by:** David Welte
 

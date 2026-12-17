@@ -1,5 +1,7 @@
 # Notes: how animals behave
 
+> **Replaced by decision 0010** (docs/decisions/0010-characters-animals-and-footprints.md), accepted on 17 December 2026. These notes are kept for the record.
+
 Working notes from planning sessions. Not a decision yet: when the animal approach is settled, it
 becomes a decision record and a story under the Screen engine epic.
 

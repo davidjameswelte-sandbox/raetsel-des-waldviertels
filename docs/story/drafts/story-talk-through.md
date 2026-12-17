@@ -102,3 +102,13 @@ Ideas considered:
   thing that fights the frost.
 - **Funki reveals the real culprit**, once they are friends: "It isn't me making the cold. It's the
   Frostriese." Befriending him clears his name and points the hero to the true enemy.
+
+### Leaving town (17 December 2026)
+
+- To leave town and head north, the hero must pass a **guard at the town gate**, who asks **three
+  riddles** to make sure the hero is ready to go out into the world.
+- In the prototype, the gate itself was locked with a "Zahlenzauber" (a number spell), and Zauberin
+  Willa stood beside it and explained it; solving riddles at the gate opened it. A guard with
+  riddles keeps the same idea without magic, which suits Christian schools.
+- To settle: is the guard a new character, or someone already in the cast?
+- Local touch: Krems's famous old town gate is the Steiner Tor.

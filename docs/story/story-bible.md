@@ -145,6 +145,7 @@ spreads, the hero sets out on the adventure.
   good for the trouble they caused. They grumble about it, with flour on their noses.
 - Berta's grumble: "Those two boys have been nothing but trouble since the day they were born."
 - In the book they end up baked in the dough; that part is left out.
+- Moritz also starts the basilisk quest in the bakery's cellar (see the Basilisk).
 
 ## The shopkeepers in the market square
 
@@ -520,11 +521,24 @@ In the game (decided 17 December 2026):
   a rattling chain, so he never frightens the little ones.
 - Like every season, it can be switched off by a school.
 
+### The Basilisk (Vienna legend)
+
+- In the legend, a foul stench rose from a well in Vienna's Schönlaterngasse. A brave baker's
+  apprentice was lowered down and found the basilisk, a monster whose gaze could kill. He held up a
+  mirror; the creature saw its own reflection and turned to stone. The house there is still called
+  "Zum Basilisken". Viennese children and parents may well know the story.
+- **In the game**, the basilisk lives in the **cellar of Berta's bakery** (as in the prototype),
+  not a well, since the game already has Frau Holle's wishing well and Else's forest well. A
+  dreadful smell comes up through the bakery floor.
+- **Moritz** (of Max und Moritz) knows about the basilisk in the cellar but is too scared to go
+  down and face it. He sends the hero on the quest and gives the hero the **mirror**.
+- The hero goes down, holds up the mirror, and the basilisk sees itself and turns harmlessly to
+  stone. He is more silly than deadly: his only harm is the smell.
+
 ### Still to be gone through
 
 From the prototype's "extension-of-characters" branch, discussion paused here:
 
-- the Basilisk, in a Vienna cellar
 - the Klagenfurt Lindwurm, and the Hercules statue
 
 

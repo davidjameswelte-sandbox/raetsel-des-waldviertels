@@ -535,14 +535,6 @@ In the game (decided 17 December 2026):
 - The hero goes down, holds up the mirror, and the basilisk sees itself and turns harmlessly to
   stone. He is more silly than deadly: his only harm is the smell.
 
-### Still to be gone through
-
-From the prototype's "extension-of-characters" branch, discussion paused here:
-
-- the Klagenfurt Lindwurm, and the Hercules statue
-
-
-
 ## Left out
 
 Characters considered and dropped, kept here so the reasons are not lost.
@@ -564,6 +556,11 @@ Characters considered and dropped, kept here so the reasons are not lost.
   dwarf-like men. In the prototype's notes they were to replace the tool thieves. Dropped on
   17 December 2026: like the Saligen, they are hardly known outside Tyrol, and the magpie and the
   squirrel now steal the tools.
+- **The Klagenfurt Lindwurm and the Hercules statue** (Carinthian legend): a marsh dragon lured out
+  with a bull on a hooked chain and killed; today the Lindwurm fountain in Klagenfurt shows the
+  dragon beside a statue of Hercules. Dropped on 17 December 2026: it is a Carinthian legend far
+  from the Waldviertel, the tale is grim, and a dragon-slaying clashes with Funki, whose story is
+  that the scary dragon becomes a friend.
 
 ## Open questions
 

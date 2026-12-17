@@ -68,3 +68,10 @@ Ideas considered:
 - **Rumpelstilzchen**, which starts with a miller boasting that his daughter can spin straw into
   gold, a nice link to Rumpelstilzchen dancing in the scary forest.
 - Krabat is left out: it is a modern book, still under copyright.
+
+### Inside Krems (17 December 2026)
+
+- The first thing the hero finds in town is **the church**.
+- To settle: is this the church by the water that the hero passes on the way in, or the town's
+  main church? Pfarrer Josef is a natural first meeting there, with a blessing for the hero's first
+  trip alone.

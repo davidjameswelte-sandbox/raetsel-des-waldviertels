@@ -46,7 +46,19 @@ Started 17 December 2026.
 - Leading up to Krems: the Danube, with a church next to it and the mill. (In the prototype's
   extension, the river screen had a Donau sign, a mill with a water wheel, and Hans
   Guck-in-die-Luft walking up and down.)
-- To check: the real Krems lies on the north bank of the Danube, with the Waldviertel to its north.
-  A cabin in the Waldviertel would be north of Krems, and the hero would walk south into town, with
-  the Danube on the far side of it. Walking north into Krems would mean coming from across the
-  river.
+- The real Krems lies on the north bank of the Danube, with the Waldviertel to its north.
+- **Settled in talk:** the family's house lies **south of the Danube**. On the way north the hero
+  crosses a **bridge** over the Danube and goes up into town. (In reality a bridge links Mautern,
+  on the south bank, with Krems-Stein.) Coming in along the river, the hero passes the old church
+  by the water and the mill.
+- North of Krems lies the Waldviertel, with Funki's mountain, which matches the real map.
+
+### The miller (ideas, not decided)
+
+Millers from folklore that could fit the mill by the Danube:
+
+- the folk song **"Es klappert die Mühle am rauschenden Bach"**, which most Austrian children know;
+- **Puss in Boots** (Grimm and Perrault), which starts with a miller's son inheriting a cat;
+- **Rumpelstilzchen**, which starts with a miller boasting that his daughter can spin straw into
+  gold, a nice link to Rumpelstilzchen dancing in the scary forest.
+- Krabat is left out: it is a modern book, still under copyright.

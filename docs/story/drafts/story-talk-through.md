@@ -53,7 +53,7 @@ Started 17 December 2026.
   by the water and the mill.
 - North of Krems lies the Waldviertel, with Funki's mountain, which matches the real map.
 
-### The miller (ideas, not decided)
+### The miller at the mill
 
 **Chosen in talk:** the miller from **Rumpelstilzchen**. He boasts that his daughter can spin straw
 into gold, which ties in with Rumpelstilzchen dancing by his fire in the scary forest. To keep in

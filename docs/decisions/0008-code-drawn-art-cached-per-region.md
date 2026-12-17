@@ -43,9 +43,9 @@ those images, which is as fast as using picture files.
   during the fade between screens.
 - **Animation as flip books:** animated things, such as swaying wheat or the eagle's wings, get a
   few frames each, drawn once and shown in turn.
-- **Palettes in the data:** each region's colours, such as the darker grass of the forest, come
-  from the region's data file. The drawing code never checks the story, the place or the game's
-  state; it only draws what it is told, in the colours it is given.
+- **No story in the drawing code:** the drawing code never checks the story, the place or the
+  game's state; it only draws what it is told, in the colours it is given. Where the colours come
+  from (palettes, regions and seasons) is decided separately in decision 0009.
 - **Heroes in three views:** each of the four heroes is drawn from the front, the back and the
   side, with the side view flipped for left and right. Walking is shown with the prototype's
   gentle bob up and down rather than full walking frames, which keeps the drawing work small and

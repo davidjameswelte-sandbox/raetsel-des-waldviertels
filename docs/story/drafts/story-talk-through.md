@@ -87,7 +87,8 @@ Ideas considered:
   with Hänsel and Gretel, Berta's bakery with Max und Moritz and the Struwwelpeter children, and
   the market square with all the shops one screen further on.)
 - **Ritter Bruno** is the first person the hero bumps into on entering the town centre.
-- To settle: this makes the prologue short (house, forest path, bridge, church, Bruno), whereas the
-  story bible's prologue has the hero take on most of the town's quests before Bruno's reveal.
-  Either the town's quests move into chapter one, or Bruno greets the hero first and tells the full
-  story a little later.
+- **Bruno tells the hero the truth straight away**, as soon as the hero enters the town centre.
+- So the **prologue is short**: the house, the forest path, the bridge, the church and Josef, then
+  Bruno. **Chapter one starts the moment the hero reaches the town centre**, and the town's quests
+  become part of chapter one. (The story bible's prologue, which has the hero take on most of the
+  town's quests before the reveal, will need updating when this is settled.)

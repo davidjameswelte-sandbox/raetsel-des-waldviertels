@@ -490,12 +490,27 @@ In the game (decided 17 December 2026):
 - **Side quest, the flood:** Fischer Poldi brushes off the warning. Then the river rises, and the
   hero helps save his boats with riddles.
 
-### The Wassermann of the Thaya (to come back to)
+### The Wassermann of the Thaya (Waldviertel legend)
 
-- A Waldviertel water spirit said to have lived since time immemorial in the deepest pools of the
-  Thaya, the river in the north of the Waldviertel.
-- Noted on 17 December 2026 to come back to after the Hehmann: a possible river character, and
-  still to be researched.
+- A water spirit from Hardegg on the Thaya. In the legend, on full-moon nights he rises from the
+  deep and sits in the reeds, combing silver drops from his long green hair and beard with a
+  golden comb; whoever gathers them before dawn grows rich. He shows children a sunken town through
+  the water, with a great silver bell on the riverbed. A clever boy fetches the bell on a rope,
+  but on the bank it melts away like ice.
+- The legend's dark side, luring children into the depths, is left out entirely.
+- **Source:** the folk legend itself, retold in our own words. The written telling found online
+  comes from a Hardegg legend book of 1978, which is still under copyright, so its text is not
+  used.
+
+In the game (decided 17 December 2026):
+
+- He sits in the **forest lake**, which is free now that the Donauweibchen has moved to the Donau.
+- **Side quest:** when the hero solves his riddle, he opens a secret, dry way down through the lake
+  to an underground cave with a treasure. He never pulls anyone in.
+- **The treasure is the silver bell**, an item the hero keeps. Like the bell in the legend, it is
+  made of ice: it belongs to the Frostriese.
+- **The bell calls the Frostriese:** at the end, the hero rings it to call the Frostriese out for
+  the final confrontation. It is needed to get further, so it is earned, as the ground rules ask.
 
 ### Still to be gone through
 

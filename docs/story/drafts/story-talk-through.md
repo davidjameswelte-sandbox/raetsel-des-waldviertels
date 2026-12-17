@@ -96,5 +96,9 @@ Ideas considered:
   child, or a prince or princess, depending on the hero the child chose. A real prince or princess
   (or knight) would go north, because there is a dragon to the north that is frightening the
   townspeople.
-- To settle: does Bruno also mention the Frostriese here (why the hero was hidden, and that the
-  frost is spreading), or does the hero learn about him later, with the dragon as the first test?
+- **Bruno suspects the dragon:** he wonders whether the dragon has something to do with all the frost
+  lately, the frost creeping south over the land. That links the dragon to the winter from the
+  start, and makes a nice red herring: the dragon turns out to be a friend, and his fire is the very
+  thing that fights the frost.
+- To settle: who then tells the hero about the Frostriese himself? Funki is a natural choice, once
+  they are friends.

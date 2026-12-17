@@ -35,6 +35,9 @@ they do.
 - **Taler are for fun.** Taler buy looks for the hero (such as a new shield or hat, from the
   parts library of decision 0010) and little extras such as sweets and pastries. Children earn
   more Taler by answering riddles, for example at the wishing well.
+- **Saved on every screen, and no dead ends.** The game saves each time the hero enters a new
+  screen, so a crash never costs a child their progress or discourages them. There are no dead
+  ends anywhere: from any saved point, a child can always go on. (To be recorded as a decision.)
 - **Tools open the map.** Natural barriers block parts of the world until the right tool clears
   them, such as a scythe for an overgrown path. Papa does the clearing with sharp tools, which
   keeps them out of the child's hands and gives the family a part in the adventure.
@@ -72,7 +75,10 @@ spreads, the hero sets out on the adventure.
 - Papa clears natural barriers with the tools the hero earns from Schmied Sepp. For example, the
   overgrown path to the wishing well, south of the cabin, needs a scythe, which only becomes
   available after the hero has befriended Funki.
-- Their role in sending the hero off is still to be worked out.
+- **The send-off:** when the hero sets off, Mama packs a little bag with bread, and Papa gives the
+  hero a wooden sword he carved himself.
+- The cabin stays the hero's home, to come back to. It is not a save point: the game saves on
+  every screen (see the ground rules).
 
 ### The Frostriese (Frost Giant)
 
@@ -93,7 +99,9 @@ spreads, the hero sets out on the adventure.
   perfect match against the Frostriese's frost, and he can melt the way through at the end.
 - On the mountain he swings the pickaxe from die kluge Else to clear a rock from the pass, since
   sharp tools stay out of the child's hands and Papa is far away.
-- Open: exactly how she wins him over.
+- **How she wins him over:** Funki is shy and lonely, and he loves riddles, but nobody ever dares
+  come up to answer them. The hero answers three, and he is so happy to finally have a friend. This
+  mirrors the prototype.
 
 ### Ritter Bruno
 
@@ -580,8 +588,6 @@ Characters considered and dropped, kept here so the reasons are not lost.
 
 ## Open questions
 
-- How does the hero win Funki over?
-- What part do Mama and Papa play when the hero sets off?
 - How do the five chapters divide the story across the regions, matching the five chapter stars
   (RDW-20)?
 - How are lines written so they work for all four heroes in German?

@@ -359,9 +359,11 @@ with no quest attached.
   frost. She explains what has gone wrong: winter used to be nice and lovely, but since the
   Frostriese came, the winters have been horrible and bitterly cold. She is on the hero's side
   against him.
-- **Her reward**, as the good girl in the tale is showered with gold at the gate: either a shower of
-  Taler, or something the hero needs against the Frostriese, such as a warm feather cloak. Still to
-  be chosen.
+- **Her reward:** a **warm feather cloak**, made from the feathers of her pillows. In the tale the
+  good girl is showered with gold at the gate; here the gift is something the hero needs.
+- **The cloak is a gate:** the hero cannot enter the Frostriese's lair until she is warm enough and
+  prepared, which means having the cloak. Together with Omi's tea, which lets her into the dark
+  forest, it makes a natural step-by-step preparation against the cold.
 
 ## Open questions
 
@@ -376,4 +378,3 @@ with no quest attached.
 - What part does the fox with the crow play?
 - Which farm does the goose thief steal from?
 - Do the innkeepers of the Gasthaus zum Goldesel try to swap the donkey?
-- What is Frau Holle's reward: a shower of Taler, or a warm feather cloak against the Frostriese?

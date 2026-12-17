@@ -22,6 +22,13 @@ they do.
   are written in a neutral way wherever possible (for example "du hast es geschafft" rather than
   "du bist tapfer"), which also keeps the reading simple. Only where that cannot be done does a line
   get two versions, one for a boy and one for a girl. This document says "she" for short.
+- **Short, simple sentences.** Second graders read slowly, and many still sound out words. Lines
+  stay short and straightforward, as in the prototype, which worked for the owner's daughter, and
+  each conversation has only a few lines. Things meant for parents (such as the red herring or
+  the Struwwelpeter nods) never carry anything a child needs.
+- **Who checks the words.** The AI drafts most lines. The owner's wife, a native German speaker,
+  reviews the German, and an Austrian primary teacher in the family and the owner's mother, also
+  a teacher, check that second graders can read it.
 - **Nothing too frightening.** Scary-looking characters often turn out kind, which gives children
   a gentle lesson about rumours and first impressions.
 - **The prototype's family stays in the prototype.** Characters here are newly invented, with no

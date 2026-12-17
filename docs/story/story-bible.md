@@ -535,6 +535,19 @@ In the game (decided 17 December 2026):
 - The hero goes down, holds up the mirror, and the basilisk sees itself and turns harmlessly to
   stone. He is more silly than deadly: his only harm is the smell.
 
+### The Lindwurm, Funki's cousin (inspired by the Klagenfurt legend)
+
+- A Lindwurm is a dragon, usually long and serpent-like, often wingless or with only two legs.
+- In the Klagenfurt legend, townsmen lure a marsh dragon out with a bull on a hooked chain and kill
+  it. The game turns this round: the dragon is won over, never slain.
+- **Funki's cousin**, a she-dragon living in a cave in the scary area.
+- **Why she is grumpy:** she is a more severe version of Funki, gruff and standoffish where he is
+  shy.
+- **The quest:** after Funki has joined the hero, the two of them face her together. They talk with
+  her and convince her to come out, stop being so grumpy and join the fun. Funki helps turn her
+  round.
+- It echoes Funki's own story, so children see the lesson about first impressions twice.
+
 ## Left out
 
 Characters considered and dropped, kept here so the reasons are not lost.
@@ -556,11 +569,9 @@ Characters considered and dropped, kept here so the reasons are not lost.
   dwarf-like men. In the prototype's notes they were to replace the tool thieves. Dropped on
   17 December 2026: like the Saligen, they are hardly known outside Tyrol, and the magpie and the
   squirrel now steal the tools.
-- **The Klagenfurt Lindwurm and the Hercules statue** (Carinthian legend): a marsh dragon lured out
-  with a bull on a hooked chain and killed; today the Lindwurm fountain in Klagenfurt shows the
-  dragon beside a statue of Hercules. Dropped on 17 December 2026: it is a Carinthian legend far
-  from the Waldviertel, the tale is grim, and a dragon-slaying clashes with Funki, whose story is
-  that the scary dragon becomes a friend.
+- **The Hercules statue** from the Klagenfurt Lindwurm fountain: dropped on 17 December 2026 along
+  with the dragon-slaying legend. (The Lindwurm herself was first left out too, then brought back
+  the same day as Funki's cousin; see Austrian legends.)
 
 ## Open questions
 

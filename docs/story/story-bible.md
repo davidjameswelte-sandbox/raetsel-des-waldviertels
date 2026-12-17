@@ -37,7 +37,7 @@ they do.
   more Taler by answering riddles, for example at the wishing well.
 - **Saved on every screen, and no dead ends.** The game saves each time the hero enters a new
   screen, so a crash never costs a child their progress or discourages them. There are no dead
-  ends anywhere: from any saved point, a child can always go on. (To be recorded as a decision.)
+  ends anywhere: from any saved point, a child can always go on. (Decision 0011.)
 - **Tools open the map.** Natural barriers block parts of the world until the right tool clears
   them, such as a scythe for an overgrown path. Papa does the clearing with sharp tools, which
   keeps them out of the child's hands and gives the family a part in the adventure.

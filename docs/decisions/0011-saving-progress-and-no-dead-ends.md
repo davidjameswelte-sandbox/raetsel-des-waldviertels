@@ -1,6 +1,6 @@
 # 0011. Saving progress often, on the tablet first, with no dead ends
 
-- **Status:** Proposed
+- **Status:** Accepted
 - **Date:** 2026-12-17
 - **Decided by:** David Welte
 

@@ -55,7 +55,13 @@ Started 17 December 2026.
 
 ### The miller (ideas, not decided)
 
-Millers from folklore that could fit the mill by the Danube:
+**Chosen in talk:** the miller from **Rumpelstilzchen**. He boasts that his daughter can spin straw
+into gold, which ties in with Rumpelstilzchen dancing by his fire in the scary forest. To keep in
+mind: in the tale, the boast leads the king to lock the daughter up and threaten her, and to the
+bargain for her first child. Those parts are left out; only the boast is used, perhaps with his
+daughter rolling her eyes.
+
+Ideas considered:
 
 - the folk song **"Es klappert die Mühle am rauschenden Bach"**, which most Austrian children know;
 - **Puss in Boots** (Grimm and Perrault), which starts with a miller's son inheriting a cat;

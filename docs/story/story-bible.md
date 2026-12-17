@@ -524,7 +524,6 @@ In the game (decided 17 December 2026):
 
 From the prototype's "extension-of-characters" branch, discussion paused here:
 
-- the Fanggen and Nörgelen
 - the Basilisk, in a Vienna cellar
 - the Klagenfurt Lindwurm, and the Hercules statue
 
@@ -547,6 +546,10 @@ Characters considered and dropped, kept here so the reasons are not lost.
   gathering to dance on Walpurgis night. Dropped on 17 December 2026: witches raise the same
   concern for Christian schools as the sorceress, neither place is in the Waldviertel, and
   children and parents in Vienna and Lower Austria would hardly know the legends.
+- **The Fanggen and Nörgelen** (Tyrolean legend): shaggy wild forest women and grumpy little
+  dwarf-like men. In the prototype's notes they were to replace the tool thieves. Dropped on
+  17 December 2026: like the Saligen, they are hardly known outside Tyrol, and the magpie and the
+  squirrel now steal the tools.
 
 ## Open questions
 

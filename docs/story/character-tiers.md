@@ -32,8 +32,6 @@ draft for the owner to check; marked points are open.
 - **The wolf:** the guard at the scary forest gate.
 - **Pfarrer Josef:** the hub the hero returns to, with blessings and news that point to the next
   quest.
-- *Open:* **der weise Wastl.** He gives the key clue about Funki but no quest; story character or
-  Easter egg?
 
 ## 3. Side quest characters
 
@@ -59,6 +57,8 @@ draft for the owner to check; marked points are open.
 
 ## 4. Easter egg characters
 
+- Der weise Wastl, who says Funki is harmless: extra information only. Children who find Funki
+  without meeting him miss nothing they need.
 - Fuchs Flocke, the nervous vixen by Funki's cave
 - the fox and the grapes
 - Reineke Fuchs and the crow

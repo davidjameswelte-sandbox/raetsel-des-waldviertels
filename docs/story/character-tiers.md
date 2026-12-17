@@ -1,7 +1,7 @@
 # Character tiers (brainstorm draft)
 
 Every character in the story bible, sorted into five tiers by what they do in the game. A first
-draft for the owner to check; marked points are open.
+draft for the owner to check.
 
 1. **The main character:** the hero.
 2. **Story characters:** they drive the main story forward. The hero cannot finish the game
@@ -9,7 +9,7 @@ draft for the owner to check; marked points are open.
 3. **Side quest characters:** they give side quests, which carry many of the riddles but are not
    needed to finish the game.
 4. **Easter egg characters:** a nod to a tale, song or rhyme, with a line or two and no quest.
-5. **Meaningless animals:** background life with no lines that matter.
+5. **Background characters:** background animals and villagers, with no lines that matter.
 
 ## 1. The main character
 
@@ -81,11 +81,10 @@ draft for the owner to check; marked points are open.
 - the tortoise and the hare
 - Nikolaus and Krampus (seasonal)
 
-## 5. Meaningless animals
+## 5. Background characters
 
 - Minka the cat and Pip the mouse (named, but background charm only)
 - Franz's cows and geese, and Heidi's goats, when not part of a quest
 - background wildlife: deer, hares, hedgehogs, squirrels, birds, chickens, ducks
 - sky creatures such as the eagle and the clouds (decision 0006)
-- *Open:* the random background villagers (decision 0010) are people, not animals; they could sit
-  here too, as "background life".
+- the random background villagers (decision 0010)

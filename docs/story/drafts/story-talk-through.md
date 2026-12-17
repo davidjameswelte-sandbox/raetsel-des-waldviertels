@@ -92,3 +92,9 @@ Ideas considered:
   Bruno. **Chapter one starts the moment the hero reaches the town centre**, and the town's quests
   become part of chapter one. (The story bible's prologue, which has the hero take on most of the
   town's quests before the reveal, will need updating when this is settled.)
+- **What Bruno says**, roughly: "I know who you are." He explains that the hero is really a knight's
+  child, or a prince or princess, depending on the hero the child chose. A real prince or princess
+  (or knight) would go north, because there is a dragon to the north that is frightening the
+  townspeople.
+- To settle: does Bruno also mention the Frostriese here (why the hero was hidden, and that the
+  frost is spreading), or does the hero learn about him later, with the dragon as the first test?

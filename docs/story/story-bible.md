@@ -512,18 +512,23 @@ In the game (decided 17 December 2026):
 - **The bell calls the Frostriese:** at the end, the hero rings it to call the Frostriese out for
   the final confrontation. It is needed to get further, so it is earned, as the ground rules ask.
 
+### Nikolaus and Krampus (Austrian Advent custom)
+
+- Part of the **Christmas season** (decision 0009): an event in early December, around the 5th and
+  6th, when Austrian schools have their own Nikolaus visits.
+- Nikolaus visits the town and hands out treats. Krampus is only a grumbling shadow behind him with
+  a rattling chain, so he never frightens the little ones.
+- Like every season, it can be switched off by a school.
+
 ### Still to be gone through
 
 From the prototype's "extension-of-characters" branch, discussion paused here:
 
-- Krampus, with Nikolaus at Christmas
-- the witches' mountains, the Schöckl and the Hexenstein
 - the Fanggen and Nörgelen
 - the Basilisk, in a Vienna cellar
 - the Klagenfurt Lindwurm, and the Hercules statue
 
-Krampus and the witches need the same Christian-school eye as the wizard and the
-potion.
+
 
 ## Left out
 
@@ -538,6 +543,10 @@ Characters considered and dropped, kept here so the reasons are not lost.
   parades with frightening horned figures. Dropped on 17 December 2026: she is often seen as Frau
   Holle's Alpine sister, so she would add little next to the gentle Frau Holle, and the game
   already has enough legendary spirits for now.
+- **The witches' mountains** (the Schöckl near Graz and the Hexenstein): legends of witches
+  gathering to dance on Walpurgis night. Dropped on 17 December 2026: witches raise the same
+  concern for Christian schools as the sorceress, neither place is in the Waldviertel, and
+  children and parents in Vienna and Lower Austria would hardly know the legends.
 
 ## Open questions
 

@@ -1,6 +1,6 @@
 # 0008. Art drawn by code in the prototype's style, drawn once per region
 
-- **Status:** Proposed
+- **Status:** Accepted
 - **Date:** 2026-12-16
 - **Decided by:** David Welte
 

@@ -444,8 +444,7 @@ with no quest attached.
 
 From the prototype's "extension-of-characters" branch, discussion paused here:
 
-- the three Saligen, kind wild women in a sunny clearing (next up)
-- the Hehemann, calling "He-He" through the pines
+- the Hehemann, calling "He-He" through the pines (next up)
 - the Donauweibchen, combing her green hair at the forest lake
 - Frau Perchta
 - Krampus, with Nikolaus at Christmas
@@ -456,6 +455,15 @@ From the prototype's "extension-of-characters" branch, discussion paused here:
 
 Krampus, Frau Perchta and the witches need the same Christian-school eye as the wizard and the
 potion.
+
+## Left out
+
+Characters considered and dropped, kept here so the reasons are not lost.
+
+- **The three Saligen** (Tyrol and Vorarlberg legend): kind mountain spirits who help shepherds,
+  bless farms and leave gifts for good people. Dropped on 17 December 2026: they are little known
+  outside western Austria, so most Waldviertel children, and many parents, would not recognise
+  them. The space is better spent on tales children know.
 
 ## Open questions
 

@@ -78,5 +78,5 @@ Ideas considered:
   the way.
 - To settle: is this the church by the water that the hero passes on the way in, or the town's
   main church (in real Krems, St. Veit in the old town)?
-- To settle: if Josef baptized the hero as a baby, does he know who the hero really is, and keep
-  the secret along with Bruno?
+- **Josef knows the secret.** Having baptized the hero, he knows who the hero really is. He alludes
+  to it, but says nothing outright, leaving the reveal to Bruno.

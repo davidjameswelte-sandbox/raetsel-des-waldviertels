@@ -287,6 +287,9 @@ different fur colour, which is just a palette change in the parts library (decis
 
 ### The magpie and the squirrel, who stole Holzfäller Jack's tools
 
+Jack loses two tools, the axe and the saw, one for each thief. The prototype's third tool, an
+adze, is dropped: few children would know what it is, and two thieves keep it simple.
+
 - **The magpie** stole the **axe**, because she loves shiny things. She swaps it back for something
   else shiny: a button from Gerti's tailor shop.
   - The button costs 1 Taler. This is a deliberate small exception to "earned, not bought", to
@@ -320,6 +323,4 @@ different fur colour, which is just a palette change in the parts library (decis
 - What is the brave little tailor's name?
 - How does the hero get past the wolf?
 - What part does the fox with the crow play?
-- In the prototype, Holzfäller Jack lost three tools (saw, axe and adze). Is there still a third
-  thief?
 - Which farm does the goose thief steal from?

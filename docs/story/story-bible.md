@@ -640,8 +640,6 @@ Characters considered and dropped, kept here so the reasons are not lost.
 
 ## Open questions
 
-- How do the five chapters divide the story across the regions, matching the five chapter stars
-  (RDW-20)?
 - What is the Lindwurm's name?
 - Does chapter two end with the diamond key or with Frau Holle's cloak?
 - What are chapters three to five, exactly, and what are the chapter names?

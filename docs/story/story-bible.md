@@ -312,6 +312,57 @@ adze, is dropped: few children would know what it is, and two thieves keep it si
 - Children may know these from tea at home, and they look different enough to draw. Arnika is
   left out: it is a local favourite, but not something you drink.
 
+## Fairy-tale nods
+
+Characters from tales, fables and legends, first planned on the prototype's
+"extension-of-characters" branch. Many are small Easter eggs for children who know the stories,
+with no quest attached.
+
+### Tischlein deck dich: the Gasthaus zum Goldesel (Grimm tale)
+
+- A small inn with two grumpy innkeepers.
+- **The Goldesel**, the gold donkey, pops out a Taler for each riddle answered correctly, a way to
+  earn coins like the wishing well. (The prototype used times-table riddles.)
+- **The lying goat**, nearby, fibs that she is too full to eat another leaf: "Ich bin so satt, ich
+  mag kein Blatt! Mäh!" An Easter egg only, with no quest.
+- Open: whether the innkeepers try to swap the donkey, as in the tale.
+
+### Rotkäppchen (Grimm tale)
+
+- Stands before the gate to the scary forest, where the wolf pops his head out. The two are linked:
+  he is her wolf.
+- She says she is afraid to go on, but she has to bring the basket to her grandmother's house.
+- An Easter egg only, with no quest.
+
+### Rumpelstilzchen (Grimm tale)
+
+- In the scary forest, dancing around his fire and singing his little song ("Ach wie gut, dass
+  niemand weiß ...").
+- The hero sees him and sneaks away. There is no name-guessing riddle, since children never type
+  free text (decision 0004).
+
+### Die Bremer Stadtmusikanten (Grimm tale)
+
+- The donkey, the dog, the cat and the rooster stand next to a small cabin.
+- When the hero talks to them, they just make their noises: bray, bark, meow and crow, perhaps
+  stacked on each other's backs as in the tale. An Easter egg only.
+
+### Frau Holle (Grimm tale)
+
+- The owner's daughter was thrilled to find her in the prototype, so she gets a proper side quest.
+- She is found at the **wishing well**, south of the cabin. The hero drops down the well into Frau
+  Holle's world, as in the tale:
+  - the bread in the oven calls "take me out", and the hero counts the loaves;
+  - the apple tree says "shake me", and the hero counts the apples;
+  - the hero shakes out Frau Holle's pillows, and it snows up above.
+- **The good winter:** Frau Holle makes the gentle, cosy snow, while the Frostriese makes the cruel
+  frost. She explains what has gone wrong: winter used to be nice and lovely, but since the
+  Frostriese came, the winters have been horrible and bitterly cold. She is on the hero's side
+  against him.
+- **Her reward**, as the good girl in the tale is showered with gold at the gate: either a shower of
+  Taler, or something the hero needs against the Frostriese, such as a warm feather cloak. Still to
+  be chosen.
+
 ## Open questions
 
 - How does the hero win Funki over?
@@ -324,3 +375,5 @@ adze, is dropped: few children would know what it is, and two thieves keep it si
 - How does the hero get past the wolf?
 - What part does the fox with the crow play?
 - Which farm does the goose thief steal from?
+- Do the innkeepers of the Gasthaus zum Goldesel try to swap the donkey?
+- What is Frau Holle's reward: a shower of Taler, or a warm feather cloak against the Frostriese?

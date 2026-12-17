@@ -54,6 +54,11 @@ draft for the owner to check; marked points are open.
 - **The Lindwurm, Funki's cousin:** winning her over with Funki. Optional: if the hero took the
   time to win her over, she shows up and helps in the final confrontation with the Frostriese.
 - **The Goldesel:** a Taler for each riddle answered (a coin source, like the wishing well).
+- **The shopkeepers, quests still to be written:** each will get a side quest of their own.
+  - **Bäckerin Berta**, the baker (Max und Moritz work in her bakery)
+  - **Zuckerl-Zenzi**, the sweet shop
+  - **Schneiderin Gerti**, the tailor (she also sells the magpie's button)
+  - **Hutmacher Ferdl**, the hatter who talks in rhymes
 
 ## 4. Easter egg characters
 
@@ -84,10 +89,3 @@ draft for the owner to check; marked points are open.
 - sky creatures such as the eagle and the clouds (decision 0006)
 - *Open:* the random background villagers (decision 0010) are people, not animals; they could sit
   here too, as "background life".
-
-## Open: the shopkeepers
-
-The shopkeepers sell things but give no quests of their own, so they fit none of the five tiers
-neatly: **Bäckerin Berta**, **Zuckerl-Zenzi**, **Schneiderin Gerti** (the magpie's button),
-**Hutmacher Ferdl**. Sepp, Resi and Poldi are placed above because of their quests. Options: a
-sixth group for shopkeepers, or Easter egg tier with a shop.

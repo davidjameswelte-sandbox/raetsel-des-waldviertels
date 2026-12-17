@@ -457,16 +457,25 @@ What the legends say:
 - Whoever calls back with the same shout is in trouble: in the Bohemian tales he leaps onto their
   back and makes them carry him ("aufhocken").
 
-Ideas for the game (to be decided):
+- **The Krems version** (Theodor Vernaleken, "Mythen und Bräuche des Volkes in Österreich",
+  Vienna 1859, public domain): the Hehmann was a house spirit who liked to work in the stable and
+  kitchen. His teasing wore people down, so a priest came to free the household of him. The
+  Hehmann jeered: "You once stole an egg from your mother, you thief!" After that he haunted
+  people more fiercely, above all in the nearby forest, where he led them astray. Once he had left
+  the farmer's house, the farmer had no more luck.
 
-- He is **only heard, never seen**: a "He-He" echoing through the pines of the dark forest adds a
-  shiver with nothing scary on screen.
-- A character can warn the hero: "If you hear the Hehmann, never call back!" The scary part of
-  the legend stays a warning and never happens.
-- His habit of rushing along one fixed path could become a gentle obstacle: the hero waits until
-  his call has passed before crossing his path.
-- Perhaps at the very end, once the Frostriese is beaten, he finally shows himself and is just a
-  lonely old forest spirit.
+In the game (decided 17 December 2026):
+
+- **Heard first:** now and then, when the hero enters a screen in the forest, he calls out
+  "He-He!" to her, never seen.
+- **Met later:** the hero meets him in a clearing and learns his story. Long ago he worked on a
+  farm in the stable and kitchen, until his teasing got him driven off by a priest **from long
+  ago**, never Pfarrer Josef.
+- **Side quest, homecoming:** the hero brings him back to town, so his story has a resolution and
+  he returns to the community.
+- **Welcomed back:** Pfarrer Josef, the new priest, is the one who welcomes him back into the flock,
+  a reconciliation. He could go back to helping in a stable, perhaps Bauer Franz's.
+- The scary parts of the legends (leading people astray, leaping onto backs) are not shown.
 
 ### The Wassermann of the Thaya (to come back to)
 

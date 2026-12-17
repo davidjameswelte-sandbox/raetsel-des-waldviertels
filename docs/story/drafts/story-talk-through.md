@@ -86,3 +86,8 @@ Ideas considered:
 - (The prototype's extension had the same layout: the main square with the church, the fountain
   with Hänsel and Gretel, Berta's bakery with Max und Moritz and the Struwwelpeter children, and
   the market square with all the shops one screen further on.)
+- **Ritter Bruno** is the first person the hero bumps into on entering the town centre.
+- To settle: this makes the prologue short (house, forest path, bridge, church, Bruno), whereas the
+  story bible's prologue has the hero take on most of the town's quests before Bruno's reveal.
+  Either the town's quests move into chapter one, or Bruno greets the hero first and tells the full
+  story a little later.

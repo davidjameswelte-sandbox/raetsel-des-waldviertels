@@ -100,5 +100,5 @@ Ideas considered:
   lately, the frost creeping south over the land. That links the dragon to the winter from the
   start, and makes a nice red herring: the dragon turns out to be a friend, and his fire is the very
   thing that fights the frost.
-- To settle: who then tells the hero about the Frostriese himself? Funki is a natural choice, once
-  they are friends.
+- **Funki reveals the real culprit**, once they are friends: "It isn't me making the cold. It's the
+  Frostriese." Befriending him clears his name and points the hero to the true enemy.

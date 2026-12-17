@@ -76,8 +76,7 @@ Ideas considered:
 - He asks what the hero is doing. The hero says this is the first trip into town alone (the hero is
   quiet, so the child picks this as an answer). He gives the hero a blessing, and the hero goes on
   the way.
-- To settle: is this the church by the water that the hero passes on the way in, or the town's
-  main church (in real Krems, St. Veit in the old town)?
+- It is simply **a church**, not modelled on a particular real one.
 - **Josef knows the secret.** Having baptized the hero, he knows who the hero really is. He alludes
   to it, but says nothing outright, leaving the reveal to Bruno.
 - After the church, the hero goes towards the **centre of town**, where many of the characters

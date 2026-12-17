@@ -40,3 +40,13 @@ Started 17 December 2026.
 - In town the hero runs into **Ritter Bruno**, who knows who the hero really is. He tells the hero
   the story and gets the hero started on the way to Funki. That turns the little outing into the
   real adventure, and starts chapter one.
+
+### The way into Krems (17 December 2026)
+
+- Leading up to Krems: the Danube, with a church next to it and the mill. (In the prototype's
+  extension, the river screen had a Donau sign, a mill with a water wheel, and Hans
+  Guck-in-die-Luft walking up and down.)
+- To check: the real Krems lies on the north bank of the Danube, with the Waldviertel to its north.
+  A cabin in the Waldviertel would be north of Krems, and the hero would walk south into town, with
+  the Danube on the far side of it. Walking north into Krems would mean coming from across the
+  river.

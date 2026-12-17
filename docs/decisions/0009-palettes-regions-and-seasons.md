@@ -1,6 +1,6 @@
 # 0009. Colour palettes in layers: base, region and season
 
-- **Status:** Proposed
+- **Status:** Accepted
 - **Date:** 2026-12-17
 - **Decided by:** David Welte
 

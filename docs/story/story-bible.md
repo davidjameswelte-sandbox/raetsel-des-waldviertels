@@ -542,11 +542,13 @@ In the game (decided 17 December 2026):
   it. The game turns this round: the dragon is won over, never slain.
 - **Funki's cousin**, a she-dragon living in a cave in the scary area.
 - **Why she is grumpy:** she is a more severe version of Funki, gruff and standoffish where he is
-  shy.
+  shy, and the Frostriese's cold has crept into her cave, which makes her crosser still.
 - **The quest:** after Funki has joined the hero, the two of them face her together. They talk with
   her and convince her to come out, stop being so grumpy and join the fun. Funki helps turn her
   round.
+- **In the end game** she joins the final confrontation with the Frostriese, alongside Funki.
 - It echoes Funki's own story, so children see the lesson about first impressions twice.
+- Her name is still to be chosen.
 
 ## Left out
 
@@ -583,4 +585,5 @@ Characters considered and dropped, kept here so the reasons are not lost.
 - What is the brave little tailor's name?
 - How does the hero get past the wolf?
 - Which farm does the goose thief steal from?
+- What is the Lindwurm's name?
 - Do the innkeepers of the Gasthaus zum Goldesel try to swap the donkey?

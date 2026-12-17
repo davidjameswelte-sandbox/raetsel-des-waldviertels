@@ -609,7 +609,8 @@ In the game (decided 17 December 2026):
 - **The quest:** after Funki has joined the hero, the two of them face her together. They talk with
   her and convince her to come out, stop being so grumpy and join the fun. Funki helps turn her
   round.
-- **In the end game** she joins the final confrontation with the Frostriese, alongside Funki.
+- **A side quest, not required:** winning her over is optional. If the hero took the time to do
+  it, she shows up during the final confrontation with the Frostriese, alongside Funki.
 - It echoes Funki's own story, so children see the lesson about first impressions twice.
 - Her name is still to be chosen.
 

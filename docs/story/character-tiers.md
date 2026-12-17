@@ -32,8 +32,6 @@ draft for the owner to check; marked points are open.
 - **The wolf:** the guard at the scary forest gate.
 - **Pfarrer Josef:** the hub the hero returns to, with blessings and news that point to the next
   quest.
-- *Open:* **the Lindwurm.** She joins the final confrontation; is winning her over required, or a
-  side quest?
 - *Open:* **der weise Wastl.** He gives the key clue about Funki but no quest; story character or
   Easter egg?
 
@@ -55,6 +53,8 @@ draft for the owner to check; marked points are open.
 - **The Hehmann:** the homecoming quest.
 - **The three billy goats and the troll:** the troll's riddles and the red herring.
 - **Moritz and the Basilisk:** the mirror quest in the bakery's cellar.
+- **The Lindwurm, Funki's cousin:** winning her over with Funki. Optional: if the hero took the
+  time to win her over, she shows up and helps in the final confrontation with the Frostriese.
 - **The Goldesel:** a Taler for each riddle answered (a coin source, like the wishing well).
 
 ## 4. Easter egg characters

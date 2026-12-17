@@ -429,6 +429,34 @@ with no quest attached.
   Poldi says something like "Here, you can have this red herring for free. Nobody really wants it
   anyway. I can't sell it."
 
+## Austrian legends
+
+### The Wurzeltzipp (Vorarlberg legend)
+
+- A woodland spirit from Vorarlberg, lost in the Waldviertel forest near Bauer Franz's farm.
+- Franz once mentions that he thought he saw someone following him from Vorarlberg: it turns out
+  to be the Wurzeltzipp.
+- He hides in the forest and tells the hero he is completely lost and asks for help getting home.
+- Side quest: a compass riddle, such as "go two north, then one west", which uses the compass on
+  every screen (decision 0007) and is good early direction work for second graders.
+
+### Still to be gone through
+
+From the prototype's "extension-of-characters" branch, discussion paused here:
+
+- the three Saligen, kind wild women in a sunny clearing (next up)
+- the Hehemann, calling "He-He" through the pines
+- the Donauweibchen, combing her green hair at the forest lake
+- Frau Perchta
+- Krampus, with Nikolaus at Christmas
+- the witches' mountains, the Schöckl and the Hexenstein
+- the Fanggen and Nörgelen
+- the Basilisk, in a Vienna cellar
+- the Klagenfurt Lindwurm, and the Hercules statue
+
+Krampus, Frau Perchta and the witches need the same Christian-school eye as the wizard and the
+potion.
+
 ## Open questions
 
 - How does the hero win Funki over?

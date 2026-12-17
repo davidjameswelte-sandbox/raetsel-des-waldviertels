@@ -268,7 +268,8 @@ different fur colour, which is just a palette change in the parts library (decis
 
 ### Bäuerin Heidi, with her vegetables and goats
 
-- Grows vegetables, as in the prototype.
+- Grows vegetables, as in the prototype. Her vegetables are wilting from bad luck until the
+  Hehmann comes home to help in her stable (see the Hehmann), and then her farm turns green again.
 - Also keeps a flock of goats, a quiet nod to Johanna Spyri's "Heidi" (1880, public domain).
 - Side quest: the goats' milk, measured in litres, which is second grade measuring.
 
@@ -474,8 +475,20 @@ In the game (decided 17 December 2026):
 - **Side quest, homecoming:** the hero brings him back to town, so his story has a resolution and
   he returns to the community.
 - **Welcomed back:** Pfarrer Josef, the new priest, is the one who welcomes him back into the flock,
-  a reconciliation. He could go back to helping in a stable, perhaps Bauer Franz's.
+  a reconciliation.
+- **The farm's luck returns:** as in the old tale, the farm he left lost its luck. In the game this
+  is **Bäuerin Heidi's farm**: her vegetables are grey and wilted while he is gone. Once he is home
+  and helping in her stable again, her luck returns and the farm turns green again, a change the
+  child can see on screen.
 - The scary parts of the legends (leading people astray, leaping onto backs) are not shown.
+
+### The Donauweibchen (Vienna legend)
+
+- In the legend, a water maiden who rises from the Donau. In the best-known tale she warns
+  fishermen of a coming flood. (The prototype put her at a forest lake; she moves to the Donau.)
+- When the hero talks to her by the Donau, she warns of a flood that is coming.
+- **Side quest, the flood:** Fischer Poldi brushes off the warning. Then the river rises, and the
+  hero helps save his boats with riddles.
 
 ### The Wassermann of the Thaya (to come back to)
 
@@ -488,7 +501,6 @@ In the game (decided 17 December 2026):
 
 From the prototype's "extension-of-characters" branch, discussion paused here:
 
-- the Donauweibchen, combing her green hair at the forest lake
 - Frau Perchta
 - Krampus, with Nikolaus at Christmas
 - the witches' mountains, the Schöckl and the Hexenstein

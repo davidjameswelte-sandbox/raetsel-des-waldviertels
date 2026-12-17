@@ -29,8 +29,9 @@ they do.
   der weise Wastl. Other elements are checked with the same eye (see the open questions).
 - **Earned, not bought.** Anything needed to get further in the game, such as a tool or the
   lantern, is earned by helping someone or solving riddles, never bought with Taler. That keeps
-  the pacing in the game's hands, and no child gets stuck for lack of coins. The one small
-  exception is the magpie's button, which costs 1 Taler and is given free to a child with none.
+  the pacing in the game's hands, and no child gets stuck for lack of coins. There are two small
+  exceptions, each costing 1 Taler and given free to a child with none: the magpie's button and
+  the troll's red herring.
 - **Taler are for fun.** Taler buy looks for the hero (such as a new shield or hat, from the
   parts library of decision 0010) and little extras such as sweets and pastries. Children earn
   more Taler by answering riddles, for example at the wishing well.
@@ -88,8 +89,10 @@ spreads, the hero sets out on the adventure.
   and he turns out to be right.
 - **Then the meeting:** she faces him, solves riddles, and he turns out to be shy and kind. They
   become friends.
-- **Later he helps her:** his fire is a perfect match against the Frostriese's frost, and he
-  can melt the way through at the end.
+- **Later he helps her:** in the end game Funki flies over and goes with her. His fire is a
+  perfect match against the Frostriese's frost, and he can melt the way through at the end.
+- On the mountain he swings the pickaxe from die kluge Else to clear a rock from the pass, since
+  sharp tools stay out of the child's hands and Papa is far away.
 - Open: exactly how she wins him over.
 
 ### Ritter Bruno
@@ -134,12 +137,14 @@ spreads, the hero sets out on the adventure.
   after him. That turns the two Jacks into a little family joke rather than a mix-up, and the
   bucket quest can start at his cabin.
 
-### Bäckerin Berta, the baker
+### Bäckerin Berta, the baker, with Max und Moritz
 
 - Sells typical Austrian pastries, such as Krapfen, Buchteln and Apfelstrudel, as fun extras for
   Taler.
-- Her story is still open: in the prototype she talked about an earlier adventure, which does not
-  exist in the new game.
+- **Max und Moritz** (Wilhelm Busch, public domain) work in her bakery as a punishment, to make
+  good for the trouble they caused. They grumble about it, with flour on their noses.
+- Berta's grumble: "Those two boys have been nothing but trouble since the day they were born."
+- In the book they end up baked in the dough; that part is left out.
 
 ## The shopkeepers in the market square
 
@@ -231,10 +236,12 @@ different fur colour, which is just a palette change in the parts library (decis
 - No quest, just a character she bumps into: a little nod for those who know the fable. He could
   offer a tiny riddle, such as counting the grapes he cannot reach.
 
-### The fox and the crow (Aesop's fable)
+### Reineke Fuchs, the fox and the crow (Aesop's fable)
 
-- A fox who flatters a crow until she drops her cheese.
-- A separate fox from the grapes fox. His part in the game is still to be worked out.
+- Reineke Fuchs, the trickster fox of German fables, is the fox who flatters a crow until she
+  drops her cheese. A separate fox from the grapes fox.
+- In the prototype he was the third tool thief; that role is gone, since Jack now loses only two
+  tools.
 
 ### The wolf
 
@@ -365,6 +372,63 @@ with no quest attached.
   prepared, which means having the cloak. Together with Omi's tea, which lets her into the dark
   forest, it makes a natural step-by-step preparation against the cold.
 
+### Die kluge Else (Grimm tale)
+
+- In the tale, Else sees a pickaxe stuck in the cellar wall and cries over everything that might
+  go wrong one day: a story about worrying over things that have not happened.
+- In the game she sits by a well on one of the big forest screens, crying and complaining about a
+  pickaxe stuck near the well: "What if it falls on someone?" Her worry is softened from the
+  tale, which imagines it falling on her future child.
+- The hero removes the pickaxe, which makes her happy.
+- **The Easter egg becomes a key:** later, on the mountain, Funki uses the pickaxe to clear a
+  rock and open a mountain pass.
+
+### Struwwelpeter (Heinrich Hoffmann, public domain)
+
+- Just stands in a corner of town, an Easter egg. When the hero talks to him, he says something
+  like "Cut my hair? Cut my nails? Never!"
+
+### Der böse Friederich (Struwwelpeter)
+
+- An Easter egg: Friederich in bed with a bandaged leg, while his dog happily eats his sausages at
+  the table. The book's dog-whipping and biting are left out.
+
+### Zappel-Philipp (Struwwelpeter)
+
+- Walks around outside in the town. When the hero talks to him, he says he was thrown out of the
+  house for causing trouble at the table.
+
+### Hans Guck-in-die-Luft (Struwwelpeter)
+
+- Walks back and forth along the Donau, staring at the sky.
+- If the hero gets too close, he bumps into her and knocks her back (the "push" behaviour of
+  decision 0010), then says: "Oh, I'm sorry! Have you seen the clouds today? They're just so
+  beautiful."
+- As with every push, it never knocks her into the water, never leaves her stuck and never blocks
+  the way.
+
+### The sleeping hunter (from "Der wilde Jäger", Struwwelpeter)
+
+- Kept innocent: the hunter snores under a birch in the birch grove while a cheeky hare tiptoes
+  around him. The book's stolen gun is left out.
+- The hare can be the same boastful hare as on the race meadow.
+
+### The tortoise and the hare (Aesop's fable)
+
+- An Easter egg on a race meadow: the hare boasts, and the tortoise says that slow and steady wins
+  the race.
+
+### The three billy goats and the troll (Norwegian folk tale)
+
+- Another foreign nod, like the English rhymes.
+- The goats want to cross a bridge but are scared of the troll under it.
+- Side quest: the hero answers the troll's riddles and satisfies him with a fish, and the goats can
+  pass.
+- **The red herring:** the fish is a red herring, bought from Fischer Poldi for 1 Taler, a little
+  joke for English-speaking parents (it is not a saying in German). If the hero has no Taler,
+  Poldi says something like "Here, you can have this red herring for free. Nobody really wants it
+  anyway. I can't sell it."
+
 ## Open questions
 
 - How does the hero win Funki over?
@@ -372,9 +436,7 @@ with no quest attached.
 - How do the five chapters divide the story across the regions, matching the five chapter stars
   (RDW-20)?
 - How are lines written so they work for all four heroes in German?
-- What is Bäckerin Berta's story?
 - What is the brave little tailor's name?
 - How does the hero get past the wolf?
-- What part does the fox with the crow play?
 - Which farm does the goose thief steal from?
 - Do the innkeepers of the Gasthaus zum Goldesel try to swap the donkey?

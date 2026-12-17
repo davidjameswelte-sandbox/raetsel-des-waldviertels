@@ -29,7 +29,8 @@ they do.
   der weise Wastl. Other elements are checked with the same eye (see the open questions).
 - **Earned, not bought.** Anything needed to get further in the game, such as a tool or the
   lantern, is earned by helping someone or solving riddles, never bought with Taler. That keeps
-  the pacing in the game's hands, and no child gets stuck for lack of coins.
+  the pacing in the game's hands, and no child gets stuck for lack of coins. The one small
+  exception is the magpie's button, which costs 1 Taler and is given free to a child with none.
 - **Taler are for fun.** Taler buy looks for the hero (such as a new shield or hat, from the
   parts library of decision 0010) and little extras such as sweets and pastries. Children earn
   more Taler by answering riddles, for example at the wishing well.
@@ -203,18 +204,110 @@ spreads, the hero sets out on the adventure.
 - Riddles: counting webs or flies for second grade; a spider's eight legs can lead to times
   tables later.
 
-### Characters carried over from the prototype
+## The forest
 
-Still to be gone through one by one:
+Foxes are common in the Waldviertel (and in Vienna), so the game has several. Each has a slightly
+different fur colour, which is just a palette change in the parts library (decision 0010).
 
-- Fuchs Flocke, the fox
-- the little werewolf at the Finsterwald gate
-- Bauer Franz and his cows, with Minka the cat and Pip the mouse
-- Bäuerin Heidi and her vegetables
-- Bär Oso and the honey riddles
-- Tischler Opi, the carpenter
-- the squirrel and the magpie who stole Holzfäller Jack's tools
-- Omi, with her mushrooms and the courage potion
+### Fuchs Flocke, the nervous vixen
+
+- Lives by Funki's cave at the foot of the dragon mountain.
+- Before the hero befriends Funki, she is very nervous about the dragon: she has heard all the
+  scary rumours and won't go near the cave.
+- Afterwards she says something like "You've shown me the dragon is really friendly. Now I can
+  visit without fear."
+
+### The goose thief (folk song "Fuchs, du hast die Gans gestohlen")
+
+- A cheeky fox in the forest who has stolen a goose from one of the farms.
+- Side quest riddles about the stolen geese, such as "There were twelve geese, now there are nine.
+  How many did he take?", which is subtraction in the second grade sweet spot.
+- Unlike the song, nobody gets shot: the goose goes home and the fox learns his lesson.
+
+### The fox and the grapes (Aesop's fable)
+
+- A fox in the scary forest, staring at grapes he cannot reach and grumbling that they are sour
+  anyway.
+- No quest, just a character she bumps into: a little nod for those who know the fable. He could
+  offer a tiny riddle, such as counting the grapes he cannot reach.
+
+### The fox and the crow (Aesop's fable)
+
+- A fox who flatters a crow until she drops her cheese.
+- A separate fox from the grapes fox. His part in the game is still to be worked out.
+
+### The wolf
+
+- Replaces the prototype's little werewolf, which does not suit Christian schools. Wolves have
+  really returned to the Waldviertel.
+- A **scary guard** at the scary forest, there to add tension. He growls and blocks the path, and
+  may serve the Frostriese, but he never hurts the hero.
+- Parked as a character for now: how the hero gets past him is still open.
+
+## The farms
+
+### Bauer Franz, the cow farmer
+
+- A cow farmer from Vorarlberg who came to the Waldviertel with his cows to try something
+  different. He drops the odd Vorarlberg greeting, such as "Grüaß di", but his dialect stays light
+  so young readers can follow it.
+- His running grumble: there are no mountains here, and his cows keep wandering off looking for
+  mountains to climb, so he has to keep an eye on them.
+- Side quest: round up the stray cows. Counting the herd is the riddle.
+
+### Minka the cat and Pip the mouse
+
+- Background charm on Franz's farm: Minka forever chases Pip and never catches him. No quest.
+
+### Bäuerin Heidi, with her vegetables and goats
+
+- Grows vegetables, as in the prototype.
+- Also keeps a flock of goats, a quiet nod to Johanna Spyri's "Heidi" (1880, public domain).
+- Side quest: the goats' milk, measured in litres, which is second grade measuring.
+
+## Beyond the crossroads
+
+### The bear family: Papa Petz, Mama Petz and little Petzi
+
+- A family of bears, tied to "Goldilocks and the Three Bears" (public domain). It echoes the
+  hero's own family of Mama, Papa and a little one.
+- Papa Petz needs to fetch honey for his family. The riddles share honey jars fairly, or by size
+  (big, middle, small), which is sharing and comparing in one go.
+- Named after Meister Petz, the traditional bear of German fables. The prototype's bear name stays
+  with the owner's family.
+
+### Tischler Opi, the carpenter
+
+- "Opi" and "Omi" are kept: they are everyday words for grandpa and grandma and do not point to
+  anyone in particular.
+- Opi is waiting for wood from Holzfäller Jack, deeper in the forest, and sends the hero north to
+  look for him.
+- This chains three characters into one errand: Opi is waiting, Jack cannot chop because his tools
+  were stolen, and the hero gets the tools back.
+
+### The magpie and the squirrel, who stole Holzfäller Jack's tools
+
+- **The magpie** stole the **axe**, because she loves shiny things. She swaps it back for something
+  else shiny: a button from Gerti's tailor shop.
+  - The button costs 1 Taler. This is a deliberate small exception to "earned, not bought", to
+    keep the quest light. To make sure no child is ever stuck, Gerti hands the button over anyway
+    if the hero has no Taler.
+- **The squirrel** stole the **saw**, buried it, and forgot where. It lies in a clearing with a
+  number of trees, and the riddle uses positions, such as "under the third tree in the second
+  row": ordinal numbers and reading a grid, a change from plain sums.
+
+### Omi, the herb grandmother (Kräuterweiblein)
+
+- Replaces the prototype's courage potion, which might raise eyebrows at Catholic schools. No
+  potions and no mushrooms.
+- Omi brews a **Kräutertee** that warms the hero against the Frostriese's cold, so she can enter
+  the dark forest, where it is extra cold. The tea is needed to get further, so it is earned.
+- Side quest: gather herbs that grow in the Waldviertel, so many of each, which is the riddle:
+  - **Kamille** (chamomile)
+  - **Thymian** (thyme)
+  - **Pfefferminze** (peppermint)
+- Children may know these from tea at home, and they look different enough to draw. Arnika is
+  left out: it is a local favourite, but not something you drink.
 
 ## Open questions
 
@@ -224,6 +317,9 @@ Still to be gone through one by one:
   (RDW-20)?
 - How are lines written so they work for all four heroes in German?
 - What is Bäckerin Berta's story?
-- Do the little werewolf and Omi's courage potion suit Christian schools? The potion could become
-  a herbal tea.
 - What is the brave little tailor's name?
+- How does the hero get past the wolf?
+- What part does the fox with the crow play?
+- In the prototype, Holzfäller Jack lost three tools (saw, axe and adze). Is there still a third
+  thief?
+- Which farm does the goose thief steal from?

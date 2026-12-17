@@ -516,14 +516,13 @@ In the game (decided 17 December 2026):
 
 From the prototype's "extension-of-characters" branch, discussion paused here:
 
-- Frau Perchta
 - Krampus, with Nikolaus at Christmas
 - the witches' mountains, the Schöckl and the Hexenstein
 - the Fanggen and Nörgelen
 - the Basilisk, in a Vienna cellar
 - the Klagenfurt Lindwurm, and the Hercules statue
 
-Krampus, Frau Perchta and the witches need the same Christian-school eye as the wizard and the
+Krampus and the witches need the same Christian-school eye as the wizard and the
 potion.
 
 ## Left out
@@ -534,6 +533,11 @@ Characters considered and dropped, kept here so the reasons are not lost.
   bless farms and leave gifts for good people. Dropped on 17 December 2026: they are little known
   outside western Austria, so most Waldviertel children, and many parents, would not recognise
   them. The space is better spent on tales children know.
+- **Frau Perchta** (Alpine legend): a winter figure of the Rauhnächte who rewards hard workers and
+  punishes the lazy, sometimes gruesomely in the oldest tales, and lives on in masked Perchten
+  parades with frightening horned figures. Dropped on 17 December 2026: she is often seen as Frau
+  Holle's Alpine sister, so she would add little next to the gentle Frau Holle, and the game
+  already has enough legendary spirits for now.
 
 ## Open questions
 

@@ -80,3 +80,10 @@ Ideas considered:
   main church (in real Krems, St. Veit in the old town)?
 - **Josef knows the secret.** Having baptized the hero, he knows who the hero really is. He alludes
   to it, but says nothing outright, leaving the reveal to Bruno.
+- After the church, the hero goes towards the **centre of town**, where many of the characters
+  are: houses with various characters the hero can talk to, around the **main square with the
+  fountain**.
+- **East of the main square** is the **market**.
+- (The prototype's extension had the same layout: the main square with the church, the fountain
+  with Hänsel and Gretel, Berta's bakery with Max und Moritz and the Struwwelpeter children, and
+  the market square with all the shops one screen further on.)

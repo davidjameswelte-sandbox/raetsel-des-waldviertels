@@ -18,8 +18,10 @@ they do.
 - **Side quests carry the riddles.** Many characters give side quests, because each one is a
   chance for more riddles.
 - **Every line works for all four heroes.** The hero is addressed by title (decision 0004), and
-  every line must work for Ritter, Ritterin, Prinz and Prinzessin, including German endings. This
-  document says "she" for short.
+  every line must work for Ritter, Ritterin, Prinz and Prinzessin, including German endings. Lines
+  are written in a neutral way wherever possible (for example "du hast es geschafft" rather than
+  "du bist tapfer"), which also keeps the reading simple. Only where that cannot be done does a line
+  get two versions, one for a boy and one for a girl. This document says "she" for short.
 - **Nothing too frightening.** Scary-looking characters often turn out kind, which gives children
   a gentle lesson about rumours and first impressions.
 - **The prototype's family stays in the prototype.** Characters here are newly invented, with no
@@ -59,6 +61,45 @@ spreads, the hero sets out on the adventure.
   hero gets to his lair, almost like a countdown. Where his frost spreads, it wins over the
   calendar's season.
 
+## Story structure
+
+The story has a prologue and **five chapters**, matching the five chapter stars (RDW-20). Chapter
+names are still to be chosen.
+
+### Prologue (not counted as a chapter)
+
+- Mama and Papa send the hero off with a wooden sword and a little lunch.
+- The hero goes into Gföhl, can take on most of the town's quests, and explores around it.
+- If testing shows children need it, the prologue can include a gentle tutorial on moving around
+  the screen.
+- It ends when **Ritter Bruno** tells the hero the truth about who they are, and chapter one
+  begins.
+
+### Chapter one: the way to Funki's cave
+
+- The quest to Funki's cave in the mountain to the north.
+- On the way the hero meets characters, hears the rumours about the dragon, and picks up some side
+  quests.
+- It ends when the hero solves Funki's riddles and they become friends.
+
+### Chapter two (draft)
+
+- Befriending Funki makes the scythe available from Sepp, so Papa can clear the path to the
+  **wishing well** and Frau Holle's quest opens.
+- **The Diamantentunnel** behind Funki opens. Inside, diamonds sparkle out of reach high in the
+  rock, and coins lie on the floor. The far end is boarded up with thick planks and stones.
+- The hero earns the **hammer** from Schmied Sepp, breaks through, and finds a sparkling
+  **diamond key**, guarded by one last tricky riddle.
+- The diamond key opens the gate to the scary forest. It brings the hero back to Funki's cave for a
+  reason, and keeps the scary forest closed until the hero is ready.
+- Still open: whether chapter two ends with the diamond key or with Frau Holle's cloak.
+
+### Chapters three to five (first cut, not yet decided)
+
+- Three: the farms and the forest beyond the crossroads.
+- Four: the scary forest and the Lindwurm.
+- Five: the Frostriese's lair.
+
 ## Main characters
 
 ### The hero
@@ -95,8 +136,12 @@ spreads, the hero sets out on the adventure.
   and he turns out to be right.
 - **Then the meeting:** she faces him, solves riddles, and he turns out to be shy and kind. They
   become friends.
-- **Later he helps her:** in the end game Funki flies over and goes with her. His fire is a
-  perfect match against the Frostriese's frost, and he can melt the way through at the end.
+- **Later he helps her:** at the gate to the scary forest he roars the wolf away and then goes
+  with her through the scary forest, so children have a friend beside them in the scary part. In
+  the end game he stays with her. His fire is a perfect match against the Frostriese's frost, and
+  he can melt the way through at the end.
+- **The Diamantentunnel:** behind Funki, at the back of his cave, is his secret tunnel, open only to
+  his friends (see the story structure).
 - On the mountain he swings the pickaxe from die kluge Else to clear a rock from the pass, since
   sharp tools stay out of the child's hands and Papa is far away.
 - **How she wins him over:** Funki is shy and lonely, and he loves riddles, but nobody ever dares
@@ -160,7 +205,8 @@ spreads, the hero sets out on the adventure.
 ### Schmied Sepp, the smith
 
 - **The key to the map.** He makes the tools that clear natural barriers, such as a scythe for
-  overgrown paths, and perhaps a pickaxe for rocks or a hook for vines.
+  overgrown paths and a **hammer** for the boarded-up end of the Diamantentunnel, and perhaps a
+  hook for vines.
 - The hero **earns each tool by helping Sepp**, never by paying for it.
 
 ### Krämerin Resi, the general store
@@ -182,10 +228,12 @@ spreads, the hero sets out on the adventure.
   tench, of a certain weight. That keeps maths in the fishing and links to measuring in the second
   grade curriculum.
 
-### Schneiderin Gerti and her husband, the brave little tailor (Grimm tale)
+### Schneiderin Gerti and her husband, Schneider Siggi (Grimm tale)
 
-- Her husband is the tailor from "Das tapfere Schneiderlein", famous for "sieben auf einen
-  Streich": seven at one blow. Everyone thinks he slew seven giants, but it was seven flies.
+- Her husband, **Schneider Siggi**, is the tailor from "Das tapfere Schneiderlein", famous for "sieben auf einen
+  Streich": seven at one blow. Everyone thinks he slew seven giants, but it was seven flies. His
+  name is short for Siegfried, the great dragon slayer of legend, a little joke for a tailor who
+  is scared stiff.
 - Now everyone wants him to go after the Frostriese, but he is too scared: he is just a tailor.
   Gerti complains that he won't go. When the hero talks to him, he explains the whole story.
 - It mirrors the hero nicely: the boaster won't go, the quiet child does.
@@ -233,7 +281,8 @@ different fur colour, which is just a palette change in the parts library (decis
 
 ### The goose thief (folk song "Fuchs, du hast die Gans gestohlen")
 
-- A cheeky fox in the forest who has stolen a goose from one of the farms.
+- A cheeky fox in the forest who has stolen a goose from **Bauer Franz's farm**, which keeps geese
+  as well as cows.
 - Side quest riddles about the stolen geese, such as "There were twelve geese, now there are nine.
   How many did he take?", which is subtraction in the second grade sweet spot.
 - Unlike the song, nobody gets shot: the goose goes home and the fox learns his lesson.
@@ -258,7 +307,10 @@ different fur colour, which is just a palette change in the parts library (decis
   really returned to the Waldviertel.
 - A **scary guard** at the scary forest, there to add tension. He growls and blocks the path, and
   may serve the Frostriese, but he never hurts the hero.
-- Parked as a character for now: how the hero gets past him is still open.
+- **Getting past him:** the diamond key opens the gate, but the wolf still blocks the way. Funki
+  flies over and gives one big roar, and the wolf slinks off. Nobody gets hurt, and it shows off
+  their friendship. Funki then goes with the hero into the scary forest, and Rotkäppchen can
+  finally go on to her grandmother's.
 
 ## The farms
 
@@ -342,7 +394,7 @@ with no quest attached.
   earn coins like the wishing well. (The prototype used times-table riddles.)
 - **The lying goat**, nearby, fibs that she is too full to eat another leaf: "Ich bin so satt, ich
   mag kein Blatt! Mäh!" An Easter egg only, with no quest.
-- Open: whether the innkeepers try to swap the donkey, as in the tale.
+- The innkeepers are just grumpy. Unlike the tale, they do not try to swap the donkey.
 
 ### Rotkäppchen (Grimm tale)
 
@@ -590,9 +642,6 @@ Characters considered and dropped, kept here so the reasons are not lost.
 
 - How do the five chapters divide the story across the regions, matching the five chapter stars
   (RDW-20)?
-- How are lines written so they work for all four heroes in German?
-- What is the brave little tailor's name?
-- How does the hero get past the wolf?
-- Which farm does the goose thief steal from?
 - What is the Lindwurm's name?
-- Do the innkeepers of the Gasthaus zum Goldesel try to swap the donkey?
+- Does chapter two end with the diamond key or with Frau Holle's cloak?
+- What are chapters three to five, exactly, and what are the chapter names?

@@ -543,6 +543,9 @@ In the game (decided 17 December 2026):
 - **Funki's cousin**, a she-dragon living in a cave in the scary area.
 - **Why she is grumpy:** she is a more severe version of Funki, gruff and standoffish where he is
   shy, and the Frostriese's cold has crept into her cave, which makes her crosser still.
+- **Foreshadowing:** Funki mentions her first, before the hero ever sees her cave: "She was always
+  grumpy, but ever since the frost came into the land, she has become much worse." Children are
+  curious about her early, and it shows that the Frostriese harms even dragons.
 - **The quest:** after Funki has joined the hero, the two of them face her together. They talk with
   her and convince her to come out, stop being so grumpy and join the fun. Funki helps turn her
   round.

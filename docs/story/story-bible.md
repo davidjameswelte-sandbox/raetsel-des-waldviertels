@@ -440,11 +440,45 @@ with no quest attached.
 - Side quest: a compass riddle, such as "go two north, then one west", which uses the compass on
   every screen (decision 0007) and is good early direction work for second graders.
 
+### The Hehmann (Waldviertel legend)
+
+A real Waldviertel legend figure, also spelt Hehemann, Höimann or Hoimann. The folklorist
+Elfriede Moser-Rath wrote a study of him as a Waldviertel legend figure ("Der Hehmann. Herkunft und
+Bedeutung einer Waldviertler Sagengestalt", 1974). He also appears in the Bohemian Forest legends
+just over the border.
+
+What the legends say:
+
+- He roams the forest, swamps and moors, and you know he is there by his long call, repeated
+  several times: "Höi! Höi!" or "Heh! Heh!", which gives him his name.
+- Each Hehmann has his own forest and his own paths, along which he rushes straight back and forth
+  in one direction, rarely leaving them.
+- He calls day and night, but most of all in autumn and in Advent.
+- Whoever calls back with the same shout is in trouble: in the Bohemian tales he leaps onto their
+  back and makes them carry him ("aufhocken").
+
+Ideas for the game (to be decided):
+
+- He is **only heard, never seen**: a "He-He" echoing through the pines of the dark forest adds a
+  shiver with nothing scary on screen.
+- A character can warn the hero: "If you hear the Hehmann, never call back!" The scary part of
+  the legend stays a warning and never happens.
+- His habit of rushing along one fixed path could become a gentle obstacle: the hero waits until
+  his call has passed before crossing his path.
+- Perhaps at the very end, once the Frostriese is beaten, he finally shows himself and is just a
+  lonely old forest spirit.
+
+### The Wassermann of the Thaya (to come back to)
+
+- A Waldviertel water spirit said to have lived since time immemorial in the deepest pools of the
+  Thaya, the river in the north of the Waldviertel.
+- Noted on 17 December 2026 to come back to after the Hehmann: a possible river character, and
+  still to be researched.
+
 ### Still to be gone through
 
 From the prototype's "extension-of-characters" branch, discussion paused here:
 
-- the Hehemann, calling "He-He" through the pines (next up)
 - the Donauweibchen, combing her green hair at the forest lake
 - Frau Perchta
 - Krampus, with Nikolaus at Christmas

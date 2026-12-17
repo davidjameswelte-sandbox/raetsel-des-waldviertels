@@ -21,3 +21,22 @@ Started 17 December 2026.
   underneath.
 - The hero starts the game with 5 coins.
 - North of the forest path is the first screen of Gföhl, with the Danube nearby.
+
+### The town: Krems instead of Gföhl (17 December 2026)
+
+- The real Gföhl is up on the plateau, and the Danube is down at Krems, about half an hour's drive
+  away; the river near Gföhl is the Kamp. Austrian parents and teachers would notice.
+- Idea: make the starting town **Krems** instead. It lies right on the Danube, it is the gateway to
+  the Waldviertel, and the Hehmann legend we use comes from the Krems area.
+- To keep in mind: Krems is a proper town with old gates and a big church, so it feels grander
+  than a village, and strictly it sits on the edge of the Waldviertel, not in it. Fine for a
+  starting town.
+- If this is settled, the story bible's "Gföhl" sections move to Krems.
+
+### Why the hero sets off (17 December 2026)
+
+- The parents do not send the hero on an adventure: they send the hero on a **first trip alone to
+  town**. The lunch and the wooden sword still fit.
+- In town the hero runs into **Ritter Bruno**, who knows who the hero really is. He tells the hero
+  the story and gets the hero started on the way to Funki. That turns the little outing into the
+  real adventure, and starts chapter one.
